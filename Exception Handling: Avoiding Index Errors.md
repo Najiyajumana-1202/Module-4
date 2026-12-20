@@ -20,9 +20,8 @@ except IndexError:
     print("You're out of list range")
 ```
 ## Output
-```
-You're out of list range
-```
+<img width="1236" height="181" alt="image" src="https://github.com/user-attachments/assets/cb7aad0b-b6dd-4561-9d96-d3b20845e98f" />
+
 ## Result
 Thus, the Python program to handle an out-of-range list index error using a try-except block was successfully executed, and the output was verified.
 
