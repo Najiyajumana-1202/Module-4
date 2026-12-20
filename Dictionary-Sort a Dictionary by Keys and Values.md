@@ -42,12 +42,8 @@ print("Sorted by values:", sorted_by_values)
 
 ```
 ## Sample Output
-```
-Original dictionary: {'banana': 3, 'apple': 5, 'cherry': 1}
-Sorted by keys: {'apple': 5, 'banana': 3, 'cherry': 1}
-Sorted by values: {'cherry': 1, 'banana': 3, 'apple': 5}
+<img width="1607" height="238" alt="image" src="https://github.com/user-attachments/assets/793ee218-6413-4895-af52-914ae8fcb47c" />
 
-```
 ## Result
 Thus, the Python program to sort a dictionary by keys and by values using the sorted() function was successfully executed, and the output was verified.
 
